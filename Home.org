@@ -1,6 +1,6 @@
 * POST a file
 
-: #+begin_src http :curl -F file1=@/home/ff/Downloads/art.jpg
+: #+begin_src http :curl -F file1=@/home/user/Downloads/file.jpg
 : POST http://site.com/api/upload
 : #+end_src
 
