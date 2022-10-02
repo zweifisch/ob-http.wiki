@@ -1,7 +1,7 @@
 # POST a file
 `
 #+begin_src http :curl -F file1=@/home/ff/Downloads/art.jpg
-POST http://ovz1.j09775017.px7zm.vps.myjino.ru/simple_api/barcodes_only_upload
+POST http://site.com/api/upload
 #+end_src
 
 #+RESULTS:
