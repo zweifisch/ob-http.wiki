@@ -1,17 +1,11 @@
 * POST a file
 
-: #+begin_src http :curl -F file1=@/home/user/Downloads/file.jpg :wrap EXPORT javascript
+: #+begin_src http :curl -F file1=@/home/user/Downloads/file.jpg :pretty json
 : POST http://site.com/api/upload
 : Accept: application/json
 : #+end_src
 
 : #+RESULTS:
-: HTTP/1.1 200 OK
-: Date: Sun, 02 Oct 2022 03:37:33 GMT
-: Content-Type: application/json
-: Content-Length: 42
-: Connection: keep-alive
-: 
-: {"id": "aa37e8a77fad4c9d8ad9a1daacbf8ef1"}
-
-
+: : {
+: :   "id": "7cbf837026c94cbbad2e8b3a420654a4"
+: : }
